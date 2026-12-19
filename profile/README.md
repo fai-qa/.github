@@ -21,17 +21,3 @@ Most AI projects stall between a good demo and daily work. Non-technical teams g
 Our testing harnesses, knowledge-graph experiments, runtime comparisons and agent simulations are developed internally first and published here once they are clean enough for outside use.
 
 Doha, Qatar · English and Arabic · Founded by [Fahed Qasim](https://github.com/fahed-ailab)
-
-
-
-
-
-
-
-
-
-
-
-
-
-
